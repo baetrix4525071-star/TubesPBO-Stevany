@@ -1,0 +1,40 @@
+.dashboard-root {
+    -fx-background-color: #F7F4EF;
+}
+
+.sidebar {
+    -fx-background-color: #EADBC8; /* Warna cokelat susu pastel */
+    -fx-pref-width: 200px;
+}
+
+.sidebar-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5C5247;
+    -fx-padding: 0 0 15 0;
+}
+
+.menu-button {
+    -fx-background-color: #FEE8B0; /* Kuning pastel lembut */
+    -fx-text-fill: #5C5247;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-cursor: hand;
+}
+
+.menu-button:hover {
+    -fx-background-color: #F8D98C;
+}
+
+.welcome-header {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A4A4A;
+}
+
+.welcome-desc {
+    -fx-font-size: 14px;
+    -fx-text-fill: #8C8C8C;
+}

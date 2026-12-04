@@ -1,0 +1,49 @@
+/* Background warna krem pastel yang lembut */
+.root-pane {
+    -fx-background-color: #FDFBF7;
+}
+
+.title-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6C5B7B;
+}
+
+.subtitle-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #999999;
+}
+
+/* Kotak teks dengan sudut membulat dan warna pastel */
+.text-field {
+    -fx-background-color: #F4F1DE;
+    -fx-background-radius: 8px;
+    -fx-border-color: #E3DCC9;
+    -fx-border-radius: 8px;
+    -fx-padding: 8px;
+    -fx-text-fill: #4A4A4A;
+}
+
+.text-field:focused {
+    -fx-border-color: #84A98C; /* Hijau mint lembut saat diklik */
+    -fx-background-color: #FFFFFF;
+}
+
+/* Tombol warna hijau sage / mint pastel */
+.pastel-button {
+    -fx-background-color: #A3C1AD;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+
+.pastel-button:hover {
+    -fx-background-color: #88AB94;
+}
+
+.error-label {
+    -fx-text-fill: #E07A5F; /* Merah bata lembut */
+    -fx-font-size: 12px;
+}
