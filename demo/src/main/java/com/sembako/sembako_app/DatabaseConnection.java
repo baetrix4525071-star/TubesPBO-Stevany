@@ -1,4 +1,4 @@
-package com.sembako.toko;
+package com.sembako.sembako_app;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

@@ -1,4 +1,4 @@
-package com.sembako.toko;
+package com.sembako.sembako_app;
 
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;

@@ -1,4 +1,4 @@
-package com.sembako.toko;
+package com.sembako.sembako_app;
 
 public class TransaksiService {
     // Fungsi menghitung total belanja kasir
