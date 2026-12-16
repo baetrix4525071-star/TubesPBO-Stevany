@@ -1,0 +1,71 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-color: #fdf2f8;
+}
+
+.shopee-header {
+    -fx-background-color: linear-gradient(to right, #ec4899, #f472b6);
+    -fx-padding: 12 18 12 18;
+}
+
+.shopee-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.shopee-badge {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #db2777;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 8 3 8;
+    -fx-background-radius: 15;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 6;
+    -fx-border-color: #f9a8d4;
+    -fx-border-radius: 6;
+    -fx-padding: 6 10 6 10;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #ec4899;
+}
+
+.product-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #fbcfe8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(236, 72, 153, 0.12), 6, 0, 0, 2);
+}
+
+.product-card:hover {
+    -fx-background-color: #fdf2f8;
+    -fx-border-color: #ec4899;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(gaussian, rgba(219, 39, 119, 0.22), 10, 0, 0, 4);
+}
+
+.price-label {
+    -fx-text-fill: #db2777;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.btn-shopee, .btn-pink {
+    -fx-background-color: #ec4899;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 6 12 6 12;
+}
+
+.btn-shopee:hover, .btn-pink:hover {
+    -fx-background-color: #db2777;
+}

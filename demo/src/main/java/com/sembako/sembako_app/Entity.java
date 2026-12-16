@@ -1,10 +1,19 @@
 package com.sembako.sembako_app;
 
 public abstract class Entity {
-    // Kelas induk abstrak untuk entitas sistem
     protected String id;
-    
-    public String getId() {
-        return id;
+    protected String nama;
+
+    public Entity(String id, String nama) {
+        this.id = id;
+        this.nama = nama;
     }
+
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
+
+    public String getNama() { return nama; }
+    public void setNama(String nama) { this.nama = nama; }
+
+    public abstract String getDeskripsiSingkat();
 }
